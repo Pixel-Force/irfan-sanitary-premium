@@ -82,18 +82,19 @@ nav.main a:hover::after{transform:scaleX(1)}
 /* ---------- hero: split editorial ---------- */
 .hero{padding:0;background:var(--navy-deep);color:#fff;position:relative;overflow:hidden}
 .hero::before{content:"IRFAN";position:absolute;right:-10px;bottom:-46px;font-family:"Cormorant Garamond",serif;font-size:clamp(120px,20vw,300px);font-weight:700;letter-spacing:.04em;color:transparent;-webkit-text-stroke:1px rgba(214,166,46,.16);line-height:1;pointer-events:none}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:76px 0 84px;position:relative;z-index:2}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:68px 0 76px;position:relative;z-index:2}
 .hero-tag{display:inline-flex;align-items:center;gap:12px;font-size:11.5px;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
 .hero-tag::before{content:"";width:46px;height:1px;background:var(--gold)}
-.hero h1{color:#fff;font-size:clamp(46px,6.2vw,84px);margin:26px 0 24px}
+.hero h1{color:#fff;font-size:clamp(37px,4.9vw,66px);margin:22px 0 20px}
 .hero h1 em{color:var(--gold)}
 .hero p.lead{font-size:18px;color:#CBD7EF;max-width:560px}
-.hero-btns{display:flex;flex-wrap:wrap;gap:14px;margin:38px 0 48px}
-.hero-trust{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(255,255,255,.18)}
+.hero-btns{display:flex;flex-wrap:wrap;gap:14px;margin:32px 0 42px}
+.hero-trust{display:grid;grid-template-columns:1fr 1.05fr 1.15fr;border-top:1px solid rgba(255,255,255,.18)}
 .hero-trust div{padding:20px 18px 4px 0}
 .hero-trust div+div{border-left:1px solid rgba(255,255,255,.18);padding-left:18px}
 .hero-trust b{font-family:"Cormorant Garamond",serif;font-size:21px;color:var(--gold);display:block;line-height:1.2}
-.hero-trust span{font-size:13px;color:#AFC0DE}
+.hero-trust span{font-size:12.5px;color:#AFC0DE}
+.hero-trust span.one-line{white-space:nowrap}
 .hero-visual{position:relative}
 .hero-arch{border-radius:999px 999px 6px 6px;overflow:hidden;border:1px solid rgba(214,166,46,.55);padding:10px}
 .hero-arch img{border-radius:999px 999px 4px 4px;height:640px;width:100%;object-fit:cover}
@@ -456,7 +457,7 @@ footer li a:hover{color:var(--gold)}
 <div class="hero-trust">
 <div><b>Premium</b><span>Premium Product Selection</span></div>
 <div><b>Wholesale</b><span>Competitive Wholesale Rates</span></div>
-<div><b>Complete</b><span>Complete Bathroom &amp; Kitchen Solutions</span></div>
+<div><b>Complete</b><span class="one-line">Bathroom &amp; Kitchen Solutions</span></div>
 </div>
 </div>
 <div class="hero-visual">
